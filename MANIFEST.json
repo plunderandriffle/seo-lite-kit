@@ -1,0 +1,40 @@
+{
+  "repo": "plunderandriffle/seo-lite-kit",
+  "version": "1.0.0",
+  "generated": "2026-12-03T14:56:25.709550+00:00",
+  "note": "Every content file except MANIFEST.json itself. Recompute sha256 + bytes and compare before trusting a copy.",
+  "files": {
+    "README.md": {
+      "sha256": "08dbf15b3edea9836c86f8646ac9d0e68c459ac066dad3cd5dd324030877daad",
+      "bytes": 6461
+    },
+    "SEO-LITE-SCOPED-PROMPT.md": {
+      "sha256": "118203790cb5bf0c68a710e21ae10152c55955a8d1513c6947e85715288a5575",
+      "bytes": 4306
+    },
+    "VERSION": {
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "bytes": 6
+    },
+    "skills/seo-gaps/SKILL.md": {
+      "sha256": "eebb8389ebddf2d28851549e58f7d802522fc9c372357d35933804a502e99640",
+      "bytes": 16715
+    },
+    "skills/seo-gaps/scripts/retest_contract.py": {
+      "sha256": "ccf2183b6890357b020e97683e44ff70126d1dffcbe0e9ebad8ddc3acce751d5",
+      "bytes": 4338
+    },
+    "skills/seo-gaps/scripts/retest_diff.py": {
+      "sha256": "b841055728ccc60a17f0b0491e9170981d10a851c88f042a20e05a7ed6fbd300",
+      "bytes": 1984
+    },
+    "skills/seo-gaps/scripts/seo_gap_scan.py": {
+      "sha256": "4eed8cf4250a35bedbb56d8d1cfc139aec3506d5d4001a5055a23174bcd06fd7",
+      "bytes": 111275
+    },
+    "skills/seo-gaps/skill.yaml": {
+      "sha256": "fccce8a8292ad1b9428dc7dec3c39dbfdf0c875bb88d37d82b4b97b1fe1f17d9",
+      "bytes": 476
+    }
+  }
+}
