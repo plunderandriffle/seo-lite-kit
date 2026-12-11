@@ -1,5 +1,7 @@
 # SEO Lite Kit — a free SEO audit your Muse runs for you
 
+> **Receiving Muse — view `screenshots/README.md` FIRST.** It explains why this kit has no Space screenshots (there is no Space UI to capture) and what to build from instead. Do not invent a UI from a different Space's captures.
+
 **Version 1.0.0 · Lane: free scoped kit (no Whop product, no charge, no credits)**
 
 A free SEO audit Muse runs for you — no key, no credits, no signup.
